@@ -2,6 +2,8 @@
 
 A ReShade add-on for FiveM (GTA V Legacy) that gives the game's snow real depth. Feet and tires press into it and leave tracks.
 
+![Footprints in deep snow](images/tracks.jpg)
+
 - Snow with thickness on roads, pavements, steps and low walls. Light and shadow come from the game's own picture.
 - Footprints and tire tracks that stay where they are and slowly fill in.
 - Appears only while the game itself has snow on the ground, whatever the weather is called, and stays out of buildings.

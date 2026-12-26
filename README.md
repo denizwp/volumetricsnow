@@ -15,7 +15,7 @@ A ReShade add-on for FiveM (GTA V Legacy) that gives the game's snow real depth.
 - FiveM with GTA V Legacy, DirectX 11
 - ReShade 6.6.2 or newer **with full add-on support**
 
-Developed and tested with NaturalVision Evolved on game build 3889. Other setups may work but have not been tested.
+Developed with NaturalVision Evolved on game build 3889. Also confirmed to work with QuantV. Other setups may work but have not been tested.
 
 ## Install
 1. Download the zip from **Releases** and copy `volumetricsnow.addon64` into `FiveM.app\plugins`, next to ReShade's `dxgi.dll`.
@@ -31,6 +31,7 @@ To remove it, delete the file.
 ## Good to know
 - Only you see the snow and the tracks.
 - Feet leave tracks only while they are visible on the screen.
+- With QuantV the add-on cannot tell yet whether the game has snow, so the layer is always there. Ctrl+K hides it.
 - Some servers do not allow ReShade or add-ons. Check the rules of the server first.
 - Something looks wrong? `volumetricsnow.log` next to the add-on says what it was doing.
 

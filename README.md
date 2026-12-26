@@ -29,7 +29,7 @@ To remove it, delete the file.
 - **Only when the game has snow** is on by default. Turn it off and raise Advanced > **Whiten ground** to have snow in any weather.
 
 ## Good to know
-- Only you see the snow and the tracks.
+- Only you see the snow and the tracks. **Shared tracks** in the menu is for servers with a companion script, which is experimental and not out yet.
 - Feet leave tracks only while they are visible on the screen.
 - With QuantV the add-on cannot tell yet whether the game has snow, so the layer is always there. Ctrl+K hides it.
 - Some servers do not allow ReShade or add-ons. Check the rules of the server first.

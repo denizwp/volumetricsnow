@@ -33,6 +33,7 @@ To remove it, delete the file.
 - Feet leave tracks only while they are visible on the screen.
 - With QuantV the add-on cannot tell yet whether the game has snow, so the layer is always there. Ctrl+K hides it.
 - Some servers do not allow ReShade or add-ons. Check the rules of the server first.
+- **No snow at all?** Turn MSAA off in the game: Settings > Graphics > MSAA > Off. The snow cannot be drawn with it.
 - Something looks wrong? `volumetricsnow.log` next to the add-on says what it was doing.
 
 ## Licenses
